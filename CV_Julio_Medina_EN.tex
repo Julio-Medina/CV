@@ -1,0 +1,260 @@
+\documentclass[a4paper,10pt]{article}
+
+%A Few Useful Packages
+\usepackage{marvosym}
+\usepackage{fontspec} 					%for loading fonts
+\usepackage{xunicode,xltxtra,url,parskip} 	%other packages for formatting
+\RequirePackage{color,graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[big]{layaureo} 				%better formatting of the A4 page
+% an alternative to Layaureo can be ** \usepackage{fullpage} **
+\usepackage{supertabular} 				%for Grades
+\usepackage{titlesec}					%custom \section
+\usepackage{multicol}
+\usepackage{float}
+
+%Setup hyperref package, and colours for links
+\usepackage{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour, linkcolor=linkcolour}
+
+%FONTS
+\defaultfontfeatures{Mapping=tex-text}
+%\setmainfont[SmallCapsFont = Fontin SmallCaps]{Fontin}
+%%% modified for Karol Kozioł for ShareLaTeX use
+\setmainfont[
+SmallCapsFont = Fontin-SmallCaps.otf,
+BoldFont = Fontin-Bold.otf,
+ItalicFont = Fontin-Italic.otf
+]
+{Fontin.otf}
+%%%
+
+%CV Sections inspired by: 
+%http://stefano.italians.nl/archives/26
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{3pt}{3pt}
+%Tweak a bit the top margin
+%\addtolength{\voffset}{-1.3cm}
+
+%Italian hyphenation for the word: ''corporations''
+\hyphenation{im-pre-se}
+
+%-------------WATERMARK TEST [**not part of a CV**]---------------
+\usepackage[absolute]{textpos}
+
+\setlength{\TPHorizModule}{30mm}
+\setlength{\TPVertModule}{\TPHorizModule}
+\textblockorigin{2mm}{0.65\paperheight}
+\setlength{\parindent}{0pt}
+
+%--------------------BEGIN DOCUMENT----------------------
+\begin{document}
+
+%WATERMARK TEST [**not part of a CV**]---------------
+%\font\wm=''Baskerville:color=787878'' at 8pt
+%\font\wmweb=''Baskerville:color=FF1493'' at 8pt
+%{\wm 
+%	\begin{textblock}{1}(0,0)
+%		\rotatebox{-90}{\parbox{500mm}{
+%			Typeset by Alessandro Plasmati with \XeTeX\  \today\ for 
+%			{\wmweb \href{http://www.aleplasmati.comuv.com}{aleplasmati.comuv.com}}
+%		}
+%	}
+%	\end{textblock}
+%}
+
+\pagestyle{empty} % non-numbered pages
+
+%\font\fb=''[cmr10]'' %for use with \LaTeX command
+
+%--------------------TITLE-------------
+\par{\centering
+		{\Huge B.Sc. Julio Antonio Medina Chután
+	}\bigskip\par}
+
+%--------------------SECTIONS-----------------------------------
+%Section: Personal Data
+\section{Personal Information}
+
+\begin{tabular}{rl}
+    \textsc{Place and date of birth:} & Guatemala, March 22, 1986 \\
+    \textsc{Address:}   & Cuchilla del Carmen, Condominio Posadas del Carmen casa no. 9\\ &Santa Catarina Pinula zona 10. \\
+    \textsc{Phone:}     & 66341252\\
+    \textsc{Mobile:} &59384689\\
+    \textsc{Email:}     & \href{mailto:julioantonio.medina@gmail.com}{julioantonio.medina@gmail.com}\\
+    \textsc{GitHub:} & \href{https://github.com/Julio-Medina}{https://github.com/Julio-Medina}\\
+    \textsc{LinkedIn:}& \href{http://linkedin.com/in/julio-medina-40691b246}{http://linkedin.com/in/julio-medina-40691b246}\\
+    \textsc{Profession:} & B.Sc. in Applied Physics
+\end{tabular}
+
+\section{Education}
+\begin{tabular}{rl}	
+
+\textsc{2023} & M.Sc. in Physics (MSc.), \textbf{USAC, ECFM}, Guatemala\\
+& Coursework completed. Private exam pending. \\&\\
+\textsc{2021} & B.Sc. in Applied Physics, \textbf{USAC, ECFM}, Guatemala\\&\\
+\textsc{2004-2006} & Electronic Engineering, \textbf{USAC}, Guatemala\\& Enrolled through the 6th semester\\&\\
+
+\textsc{2003} & High School Diploma in Computer Science with a Scientific orientation, \textbf{Suizo Americano}, Guatemala\\& Honor roll, part of the 1st excellence cohort\\&\\
+
+\textsc{2001} & Secondary-level diploma, \textbf{Suizo Americano}, Guatemala\\&\\
+
+\textsc{1998} & Primary-level diploma, \textbf{Colegio Lehnsen}, Guatemala\\
+
+
+\end{tabular}
+
+\section{Technological and Scientific Interests}
+Interest in quantum computing, machine learning, artificial intelligence, neural networks, data science, algorithm design, Big Data, numerical analysis, computer algebra systems (CAS), quantum field theory, applied physics, dynamical systems, applied mathematics, optimization, databases, high-performance computing, parallel computing, computer vision, object-oriented programming, scientific programming, model simulation.
+
+
+\section{Languages}
+\begin{tabular}{rl}
+ \textsc{Spanish:}&Native\\
+ \textsc{English:}&Fluent, written and spoken.\\
+\end{tabular}
+\pagebreak
+
+
+
+%Section: Work Experience at the top
+\section{Work Experience}
+\begin{tabular}{r|p{11cm}}
+
+\textsc{Apr 2025-Actual} & AI Trainer, Revelo \\&\footnotesize{Training of Large Language Models (LLM) through the solution of bugs and challenges in various programming languages (Python, C/C++, Fortran.). Prompt engineering.}\\\multicolumn{2}{c}{} \\
+
+\textsc{Jul 2022-Dec 2025} & Data Scientist, RENOVA\\&\footnotesize{Development of predictive models for the Market Intelligence division using Python, MATLAB, and TensorFlow. Design, development, and implementation of neural networks for automatic image recognition. Customer Analysis, customer cluster segmentation, churn analysis. Research on machine learning theory and tools for problem solving. Time-series prediction and statistical analysis. NLP. Scientific computing. Cloud computing (AWS) Model Simulators development.}\\\multicolumn{2}{c}{} \\
+
+\textsc{May 2021-Dec 2021} & Seismic Analyst and Scientific Computing Developer, INSIVUMEH\\&\footnotesize{Analysis of seismograms in the Department of Research and Geophysical Services, INSIVUMEH; also supported the development of routines for implementing scientific computing modules (Python, Bash, XML) and research on neural-network and machine-learning models.}\\\multicolumn{2}{c}{} \\
+
+
+\textsc{Mar 2020-Apr 2021} & Analyst, Programmer, and Independent Tutor \\&\footnotesize{Designed software mainly in Python and SQL; repaired and assembled new hardware; designed algorithms and tutored in various languages (\textit{Pascal, C++, Python, Java, etc...})}\\\multicolumn{2}{c}{} \\
+
+\textsc{Nov 2019-Mar 2020} & Applied Physics Internship, Department of Research and Geophysical Services, INSIVUMEH\\ & \footnotesize{A project titled: \textbf{Neural Network Analysis for Seismic Phase Detection} was carried out. It consisted of studying neural networks from their theoretical foundations—i.e., statistical mechanics and spin glass theory. The other module of the reseach done was the development of a neural network from the fundamentals involving the familiarization with the data in its original form, as well as creating routines for data regularization, normalization, and cleaning. Two neural-network architectures were designed for automatic seismogram analysis with the purpose of detecting P and S seismic phases. Tools such as Python, TensorFlow, ObsPy, and other scientific computing and programming tools were used.}\\\multicolumn{2}{c}{} \\
+
+ \textsc{Jul 2018-Dec 2018} & Teaching Assistant I, ECFM, USAC \\&\footnotesize{Teaching Assistant I at the School of Physical and Mathematical Sciences of the University of San Carlos of Guatemala. Supported the Classical Mechanics 1 course by grading assignments and worksheets, as well as substituting for the lead professor when necessary. Provided support for the calibration of high-energy physics equipment. Assisted with various tasks for ECFM. }\\\multicolumn{2}{c}{} \\
+ 
+ 
+ 
+ \textsc{Dec 2012-Apr 2013} & Database Administrator, UVG, CES \\&\emph{Center for Health Studies}\\&\footnotesize{Database administrator for the BAT-FLU project, using the \textit{SQL Server} relational database management system and designing the project schema from its inception. Worked with \textit{XML} together with SQL to add functionality to \textit{Microsoft SharePoint}. Performed statistical data analysis in \textit{R}.  }\\\multicolumn{2}{c}{} \\
+ 
+  \textsc{Jan 2012-Mar 2012} & Software QA Analyst, Xerox an ACS company \\&\emph{Software quality analyst}\\&\footnotesize{Software quality analyst for an international company; the work was performed exclusively in English. Conducted \textit{Black-box testing} and \textit{Grey-box testing}.   }\\\multicolumn{2}{c}{} \\
+  
+ \textsc{Jan 2005-Nov 2011} & Programmer and Inventory Manager, MICHELA'S \\&\emph{IT and inventory manager}\\&\footnotesize{Sole designer and programmer of the billing, inventory, kardex, customer, and credit system.  }\\\multicolumn{2}{c}{} \\
+ 
+\end{tabular}
+\pagebreak
+%Section: Education
+\section{Technical Skills}
+\begin{multicols}{2}
+ \begin{itemize}
+ \item \textsc{Python}
+ \item SQL
+ \item \textsc{R} 
+ \item AWS (EC2, RDS, ECR, Rekognition, Lambda functions.) 
+ \item Docker
+ \item XML 
+ \item Git/GitHub
+ \item JavaScript
+ \item Energy (Texas Instruments microcontrollers)
+ \item Visual Basic
+ \item \textsc{fortran}
+ \item \textsc{mpi}(Parallel computing)
+ \item \textsc{php}
+ \item \textsc{Linux (Ubuntu, Debian, Amazon Linux, etc.)}
+ %\item \textsc{Ubuntu}
+ %\item \textsc{Debian}	
+ \item \textsc{html}
+ \item gnuplot
+ \item TensorFlow, keras
+ \item Maxima
+ \item Octave/\textsc{matlab}
+ \item \textsc{Mathematica}
+ %  \textsc{Linux},Ubuntu, Excel, LaTeX, PowerPoint, \textsc{html}, qtiplot, Tensorflow, Octave, MatLab.
+ \item Pascal
+ \item Delphi 
+ \item LaTex 	
+ \item SQL
+ \item C/C++ 	
+ \item Access 
+ \item Microsoft Office(Excel, Word, PowerPoint, etc.)
+ \item Windows
+ \item \textsc{Basic} 		
+ \end{itemize}
+\end{multicols}
+\pagebreak
+\section{Online Courses}
+\vspace{4mm}
+%\begin{tabular}{l}
+\begin{itemize}
+\item{Mathematics for Machine Learning, Imperial College London, 03/10/2024}\\
+\url{https://coursera.org/share/ef41958a4edd01c001a238924ef3485f}\\
+
+\item{Introduction to Information Technology and AWS Cloud, AWS, 30/06/2024}\\
+\url{https://coursera.org/share/86272bd31c1428df5e3ace2eb7245551}\\
+
+\item{What is Data Science?, IBM, 21/07/2024}\\
+\url{https://coursera.org/share/4e279e59a84802ae7b037562be865a84}\\
+
+\item Developing Applications in Python on AWS, AWS, 12/01/2024\\
+\url{https://coursera.org/share/ab621d3edcb84ace551f9c868f05756d}\\
+
+\item AWS Technical Essentials, AWS, 10/09/2023\\
+\url{https://coursera.org/share/3a73cb8f27405cf37a3d67a7a4644856}\\
+
+\item TensorFlow Developer, DeepLearning.AI, 28/02/2023\\
+\url{https://coursera.org/share/06b35a358a4bf3c63894a4dbe9eda68f}\\
+
+\item Sequences, Times Series and Prediction, DeepLearning.AI, 27/02/2023\\
+\url{https://coursera.org/share/f1b7ac8111c0c38b5155705ad84bff02}\\
+
+\item Natural Language Processing in TensorFlow, DeepLearning.AI, 20/01/2023\\
+\url{https://coursera.org/share/2e6658433dc07c4f16b3eb6e96ebc6cf}\\
+
+\item Introduction to Statistics, STANFORD UNIVERSITY, 08/11/2022\\
+\url{https://coursera.org/share/cab18ae2ecb1406323c9f00ba6893cd7}\\
+
+\item Convolutional Neural Networks in TensorFlow, DeepLearning.AI, 16/08/2022\\
+\url{https://coursera.org/share/1c42ad6c31df231412a4cda8a982579a}\\
+
+\item Introduction to Data Analytics, IBM, 12/08/2022\\
+\url{https://coursera.org/share/6cc30ac0d393fa37f2c8e2b3dc4310c5}\\
+
+\item Ask Questions to Make Data-Driven Decisions, Google, 23/07/2022\\
+\url{https://coursera.org/share/99626fa5ed23a6f0a32f966c8a479ed6}\\
+
+\item Foundations: Data, Data, Everywhere, Google, 18/04/2022\\
+\url{https://coursera.org/share/ad236815542ae87e1f673fa8dfaa501f}\\
+
+\item SQL for Data Science, University of California, Davis, 14/02/2022\\
+\url{https://coursera.org/share/4d5e7f757906c8c0e29530f9533c2e66}\\
+
+\item Convolutional Neural Networks, DeepLearning.AI, 29/03/2021\\
+\url{https://coursera.org/share/983eea5edff43eded9e25f18ffebf756}\\
+
+\item Mathematics for Machine Learning: Linear Algebra, 07/03/2021 \\
+\url{https://coursera.org/share/56645711882e6c14a513ac949d2d031d}\\
+
+\item Open Source Software Development Methods, The Linux Foundation, 22/02/2021 \\ 
+\url{https://coursera.org/share/f40fcc99c03d4ac6d69ed4f28de95bda}\\
+
+\item Neural Networks and Deep Learning, DeepLearning.ai, 08/08/2020\\ 
+\url{https://coursera.org/share/eb70686c6d9eb6b88d688780324d7298}\\
+
+\item Introduction to TensorFlow for Artificial Intelligence, Machine Learning, and Deep Learning\\ DeepLearning.AI, 08/09/2019\\
+\url{https://coursera.org/share/de27215be13062f57e362a969e7c8303}\\
+
+\item Machine Learning, STANFORD UNIVERSITY, 27/08/2019,\\ 
+\url{https://coursera.org/share/67b9b89e6236f34f1d5c055e62802ee3}\\
+
+\item Introduction to HTML5, University of Michigan, 29/03/2016\\ 
+\url{https://coursera.org/share/8b9983c1fc17d5c5a6575cdee9ee8ebc}\\
+
+\item Interactivity with JavaScript, University of Michigan, 28/03/2016\\
+\url{https://coursera.org/share/eae86c70fc20329d2a5dd9122844f787}
+\end{itemize}
+%\end{tabular}
+
+
+\end{document}
