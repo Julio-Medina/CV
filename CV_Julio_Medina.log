@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.14159265-2.6-0.999991 (TeX Live 2019/Debian) (preloaded format=xelatex 2024.3.16)  26 JUL 2026 22:27
+This is XeTeX, Version 3.14159265-2.6-0.999991 (TeX Live 2019/Debian) (preloaded format=xelatex 2024.3.16)  26 JUL 2026 22:33
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -672,14 +672,14 @@ Overfull \hbox (26.07008pt too wide) in paragraph at lines 92--107
 [][] 
  []
 
-[1
 
-]
 Overfull \hbox (15.52032pt too wide) in paragraph at lines 123--150
-[][]
+[][] 
  []
 
-[2]
+[1
+
+] [2]
 Underfull \hbox (badness 10000) in paragraph at lines 156--157
 []\TU/Fontin.otf(0)/m/n/10 AWS(EC2, RDS, ECR, Rekognition,
  []
@@ -826,7 +826,7 @@ Package rerunfilecheck Info: File `CV_Julio_Medina.out' has not changed.
 Here is how much of TeX's memory you used:
  16267 strings out of 479819
  290490 string characters out of 5895846
- 604985 words of memory out of 5000000
+ 606985 words of memory out of 5000000
  33191 multiletter control sequences out of 15000+600000
  532890 words of font info for 49 fonts, out of 8000000 for 9000
  1349 hyphenation exceptions out of 8191
